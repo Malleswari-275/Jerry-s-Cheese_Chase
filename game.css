@@ -1,0 +1,168 @@
+body{
+	padding: 0px;
+	margin: 0px;
+	width: 100%;
+	height: 100svh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+	gap: 20px;
+	/*overflow: hidden;*/
+	background-image: url(https://wallpapers.com/images/hd/tom-and-jerry-cheese-do8tksncs3wadgff.jpg);
+	background-size: cover;
+	background-position: center -150px;
+	background-repeat: no-repeat;
+}
+table{
+	background-color: white;
+	opacity: 0.8;
+  	border-collapse: collapse;  
+  	table-layout: fixed;  
+  	/*position: relative;*/
+}
+td{
+	width: 120px;
+	height: 120px;
+	overflow: hidden;
+	text-align: center;
+}
+/*.jerry{
+	position: absolute;
+	width: 100px;
+	height: 100px;
+	top: 10px;
+	bottom: 10px;
+	left: 10px;
+	z-index: 9999;
+	transition: left 0.5s linear, top 0.5s linear;
+
+}*/
+button{
+	width: 120px;
+	height: 50px;
+	font-size: 30px;
+	border-radius: 10px;
+	cursor: pointer;
+}
+.container{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 20px;
+}
+
+.division{
+	position:absolute;
+	z-index: 9999;
+	width: 550px;
+	height: 300px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+	/*gap: 20px;*/
+	background-color: white;
+	border-radius: 20px;
+
+}
+.button2{
+	width: 200px;
+}
+.buttons{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 30px;
+}
+.para{
+	font-size: 24px;
+	text-align: center;
+}
+.home{
+	width: 100%;
+	height: 100%;
+	background-image: url(https://e1.pxfuel.com/desktop-wallpaper/435/615/desktop-wallpaper-jerry-from-tom-and-jerry-with-cheese-cheese.jpg);
+	/*background-repeat: no-repeat;*/
+	background-size: cover;
+	background-position: center -160px;
+	display: flex;
+	justify-content: start;
+	align-items: center;
+
+}
+.content_holder{
+	width: 600px;
+	height: 300px;
+	background-color: white;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+	padding: 30px;
+	border-radius: 40px;
+	opacity: 0.8;
+	margin-left: 50px;
+
+}
+.cnt{
+	font-size: 22px;
+}
+.h1{
+	margin: 10px;
+	font-size: 50px;
+}
+
+button:hover{
+	background-color: goldenrod;
+}
+
+
+.holder{
+	width: 120px;
+	height: 120px;
+	background-color: white;
+}
+
+/*.jerry{
+	width: 100px;
+	height: 100px;
+	position: ;
+}*/
+td img {
+    transition: transform 0.3s ease-in-out;
+}
+
+td img:hover {
+    transform: scale(1.1);
+}
+
+button {
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background-color: goldenrod;
+    transform: scale(1.1);
+}
+body {
+    background-image: url('https://wallpapers.com/images/hd/tom-and-jerry-cheese-do8tksncs3wadgff.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+button {
+    background: linear-gradient(to right, #f4d03f, #f39c12);
+    color: white;
+    font-weight: bold;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
